@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/nikhil-247/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/nikhil-247/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/nikhil-247/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nikhil-247/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/nikhil-247/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/nikhil-247/leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Divide and Conquer
 |  |
@@ -272,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/nikhil-247/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/nikhil-247/leetcode-solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
